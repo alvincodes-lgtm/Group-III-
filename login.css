@@ -1,0 +1,42 @@
+body
+{
+    margin: auto;
+    padding: 0;
+    background-color: gold;
+    color: white;
+    box-sizing: 300px;
+    border: 300px;
+    border-radius: 30%;
+}
+h1
+{
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    font-size: 30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+h2
+{
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    font-size: large;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+div
+{
+    margin: 0%;
+    font-weight: bold;
+    padding-left: 35%;
+    border: 12px;
+    color: black;
+    background-color:grey;
+}
+footer
+{
+    text-align: center;
+    color: black;
+}
